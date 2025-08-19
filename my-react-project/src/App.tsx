@@ -23,12 +23,12 @@ function App() {
           Click me
         </a>
         <iframe
-          src="https://drive.google.com/file/d/1PhLZfvsPQ2DeCOeC5VXzWdEzIAYQuc5L/view?usp=sharing"
+          src="https://drive.google.com/file/d/1PhLZfvsPQ2DeCOeC5VXzWdEzIAYQuc5L/preview"
           width="640"
           height="480"
           allow="autoplay"
           title="Google Drive embedded file"
-        ></iframe>
+        />
       </div>
       <h1>Vite + React</h1>
       <div className="card">
