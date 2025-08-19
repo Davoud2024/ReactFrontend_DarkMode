@@ -9,11 +9,14 @@ function App() {
   return (
     <>
       <div>
-        <a href="https://vite.dev" target="_blank">
+        <a href="https://vite.dev" target="_blank" rel="noopener">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
-        <a href="https://react.dev" target="_blank">
+        <a href="https://react.dev" target="_blank" rel="noopener">
           <img src={reactLogo} className="logo react" alt="React logo" />
+        </a>
+        <a href="https://drive.google.com/file/d/1Aj9Z8uUmgr8ubTnrb2KeRURjmcuqvn03/view?usp=drive_link" target="_blank" rel="noopener">
+          Click me
         </a>
       </div>
       <h1>Vite + React</h1>
