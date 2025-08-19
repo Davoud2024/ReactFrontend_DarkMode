@@ -1,10 +1,10 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useState } from "react";
+import reactLogo from "./assets/react.svg";
+import viteLogo from "/vite.svg";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -15,9 +15,20 @@ function App() {
         <a href="https://react.dev" target="_blank" rel="noopener">
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
-        <a href="https://drive.google.com/file/d/1Aj9Z8uUmgr8ubTnrb2KeRURjmcuqvn03/view?usp=drive_link" target="_blank" rel="noopener">
+        <a
+          href="https://drive.google.com/file/d/1PhLZfvsPQ2DeCOeC5VXzWdEzIAYQuc5L/view?usp=sharing"
+          target="_blank"
+          rel="noopener"
+        >
           Click me
         </a>
+        <iframe
+          src="https://drive.google.com/file/d/1PhLZfvsPQ2DeCOeC5VXzWdEzIAYQuc5L/view?usp=sharing"
+          width="640"
+          height="480"
+          allow="autoplay"
+          title="Google Drive embedded file"
+        ></iframe>
       </div>
       <h1>Vite + React</h1>
       <div className="card">
@@ -32,7 +43,7 @@ function App() {
         Click on the Vite and React logos to learn more
       </p>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
